@@ -18,3 +18,12 @@ Frontend
 ![image](https://user-images.githubusercontent.com/17805516/205759913-3a2499ed-47ac-448a-bc07-7d457188c1c6.png)
 
 # Connor
+
+
+# David
+Backend
+![image](https://user-images.githubusercontent.com/45209118/205764021-7695149f-999a-48c8-8ea4-9705f7cd7127.png)
+
+Frontend
+![image](https://user-images.githubusercontent.com/45209118/205764066-839fd11a-e557-4318-9ce2-0d7f79c6ca76.png)
+
